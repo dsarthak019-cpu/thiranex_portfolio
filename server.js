@@ -4,7 +4,8 @@ const express = require("express");
 const mysql = require("mysql2");
 
 const app = express();
-const PORT = 3000;
+
+const PORT = process.env.PORT || 3000;
 
 // MySQL database connection
 const db = mysql.createConnection({
